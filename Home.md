@@ -4,3 +4,6 @@ https://yumegiwa821.github.io/assessment/assessment.html
 
 ### 制約事項
 Chrome でしか動作しません。
+
+### 診断結果
+[こちら](Results)
